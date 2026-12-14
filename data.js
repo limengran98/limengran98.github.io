@@ -4,6 +4,10 @@
 // 1. News
 const newsData = [
   {
+  "date": "2026.12",
+  "content": "Awarded the <strong>Yat-sen Academic Star Award (Academic Excellence)</strong>, one of the <strong>highest honors for graduate students at Sun Yat-sen University</strong>, with only <strong>10 recipients university-wide</strong> in this category each year."
+  },
+  {
     "date": "2026.09",
     "content": "Awarded the <strong>National Scholarship</strong> for Ph.D. Students, and the <strong>Presidential Scholarship</strong> of Sun Yat-sen University."
   },
